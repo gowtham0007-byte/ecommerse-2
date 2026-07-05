@@ -1,0 +1,6 @@
+main{
+  min-height: 95vh;
+}
+:root {
+  --bs-border-width: 1px !important;
+}
